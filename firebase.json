@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "public": "hosting-dist",
+    "ignore": [
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "predeploy": [
+      "node scripts/prepare-hosting.cjs"
+    ]
+  }
+}
