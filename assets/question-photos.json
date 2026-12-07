@@ -1,0 +1,29 @@
+{
+  "14-0": {
+    "src": "assets/question-14-0.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yakov_Guminer_-_Arithmetic_of_a_counter-plan_poster_(1931).jpg",
+    "credit": "Yakov Guminer",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Yakov Guminer - Arithmetic of a counter-plan poster (1931).jpg",
+    "resized": true
+  },
+  "14-1": {
+    "src": "assets/question-14-1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R85625,_Sowjetunion,_H%C3%BCttenkombinat_in_Magnitogorsk.jpg",
+    "credit": "Bundesarchiv, Bild 183-R85625 / CC-BY-SA 3.0",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "title": "Bundesarchiv Bild 183-R85625, Sowjetunion, Hüttenkombinat in Magnitogorsk.jpg",
+    "resized": true
+  },
+  "38-0": {
+    "src": "assets/question-38-0.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Demonstration_of_facial_recognition_software.jpg",
+    "credit": "Pete Woodhead",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Demonstration of facial recognition software.jpg",
+    "resized": true
+  }
+}

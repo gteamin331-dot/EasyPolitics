@@ -1,0 +1,677 @@
+{
+  "이오시프 스탈린": {
+    "src": "assets/person-001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg",
+    "credit": "Franklin D. Roosevelt Library Public Domain Photographs",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "StalinCropped1943.jpg",
+    "resized": true
+  },
+  "블라디미르 레닌": {
+    "src": "assets/person-003.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lenin_in_1920_(cropped).jpg",
+    "credit": "Unknown, presumably official",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Lenin_in_1920_(cropped).jpg",
+    "resized": true
+  },
+  "박헌영": {
+    "src": "assets/person-005.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pak_Hon-yong_02.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Pak_Hon-yong_02.jpg",
+    "resized": true
+  },
+  "가말 압델 나세르": {
+    "src": "assets/person-006.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stevan_Kragujevic,_Gamal_Abdel_Naser_u_Beogradu,_1962_(cropped).jpg",
+    "credit": "Stevan Kragujević",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Stevan_Kragujevic,_Gamal_Abdel_Naser_u_Beogradu,_1962_(cropped).jpg",
+    "resized": true
+  },
+  "후안 페론": {
+    "src": "assets/person-007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Juan_Domingo_Per%C3%B3n_1973.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Juan_Domingo_Perón_1973.jpg",
+    "resized": true
+  },
+  "수카르노": {
+    "src": "assets/person-008.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Presiden_Sukarno_(3x4_cropped).jpg",
+    "credit": "Onbekend /Anonymous",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Presiden_Sukarno_(3x4_cropped).jpg",
+    "resized": true
+  },
+  "토머스 홉스": {
+    "src": "assets/person-009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_by_John_Michael_Wright_(colour)_(3x4_cropped).jpg",
+    "credit": "John Michael Wright",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Thomas_Hobbes_by_John_Michael_Wright_(colour)_(3x4_cropped).jpg",
+    "resized": true
+  },
+  "장 보댕": {
+    "src": "assets/person-010.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jean_Bodin.jpg",
+    "credit": "François Stuerhelt",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Jean_Bodin.jpg",
+    "resized": true
+  },
+  "카를 슈미트": {
+    "src": "assets/person-011.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1929_report_on_Carl_Schmitt.jpg",
+    "credit": "ABC",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "1929_report_on_Carl_Schmitt.jpg",
+    "resized": true
+  },
+  "프란시스코 프랑코": {
+    "src": "assets/person-012.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Francisco_Franco_posed_portrait_photograph.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "title": "Francisco_Franco_posed_portrait_photograph.jpg",
+    "resized": true
+  },
+  "안토니우 살라자르": {
+    "src": "assets/person-013.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_de_Oliveira_Salazar_portrait_(by_Manuel_Alves_San_Payo)_%E2%80%93_Lisboa.jpg",
+    "credit": "Manuel Alves de San Payo",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "António_de_Oliveira_Salazar_portrait_(by_Manuel_Alves_San_Payo)_–_Lisboa.jpg",
+    "resized": true
+  },
+  "조제프 드 메스트르": {
+    "src": "assets/person-014.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jmaistre.jpg",
+    "credit": "Carl Christian Vogel von Vogelstein",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Jmaistre.jpg",
+    "resized": true
+  },
+  "이승만": {
+    "src": "assets/person-015.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rhee_Syng-Man_in_1948.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Rhee_Syng-Man_in_1948.jpg",
+    "resized": true
+  },
+  "전두환": {
+    "src": "assets/person-016.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chun_Doo-hwan_(%EC%A0%84%EB%91%90%ED%99%98)_Presidential_Portrait.jpg",
+    "credit": "Korea.net / Korean Culture and Information Service (Photographer name)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Chun_Doo-hwan_(전두환)_Presidential_Portrait.jpg",
+    "resized": true
+  },
+  "아우구스토 피노체트": {
+    "src": "assets/person-017.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Augusto_Pinochet_foto_oficial(b).jpg",
+    "credit": "Ministerio de Relaciones Exteriores de Chile",
+    "license": "CC BY 2.0 cl",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/cl/deed.en",
+    "title": "Augusto_Pinochet_foto_oficial(b).jpg",
+    "resized": true
+  },
+  "리콴유": {
+    "src": "assets/person-018.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Lee_Kuan_Yew_of_Singapore_Making_a_Toast_at_a_State_Dinner_Held_in_His_Honor,_1975.jpg",
+    "credit": "White House Photographic Office. 1974-1977",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Prime_Minister_Lee_Kuan_Yew_of_Singapore_Making_a_Toast_at_a_State_Dinner_Held_in_His_Honor,_1975.jpg",
+    "resized": true
+  },
+  "수하르토": {
+    "src": "assets/person-019.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Suharto_1978.jpg",
+    "credit": "Pusat Sejarah dan Tradisi ABRI Markas Besar Angkatan Bersenjata Republik Indonesia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Suharto_1978.jpg",
+    "resized": true
+  },
+  "페르디난트 라살": {
+    "src": "assets/person-020.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ferdinand_Lassalle_(3x4_cropped).jpg",
+    "credit": "Philipp Graff",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Ferdinand_Lassalle_(3x4_cropped).jpg",
+    "resized": true
+  },
+  "루이 블랑": {
+    "src": "assets/person-021.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Louis_Blanc_by_Carjat_1848.jpg",
+    "credit": "Étienne Carjat",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Louis_Blanc_by_Carjat_1848.jpg",
+    "resized": true
+  },
+  "생시몽": {
+    "src": "assets/person-022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_de_Claude-Henri_de_Rouvroy,_comte_de_Saint-Simon.jpg",
+    "credit": "After Adélaïde Labille-Guiard",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Portrait_de_Claude-Henri_de_Rouvroy,_comte_de_Saint-Simon.jpg",
+    "resized": true
+  },
+  "프랭클린 루스벨트": {
+    "src": "assets/person-023.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg",
+    "credit": "Leon Perskie",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "title": "FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg",
+    "resized": true
+  },
+  "존 메이너드 케인스": {
+    "src": "assets/person-024.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Maynard_Keynes_(1929).jpg",
+    "credit": "Unknown, dedicated to Bettmann Archive",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "John_Maynard_Keynes_(1929).jpg",
+    "resized": true
+  },
+  "프랑수아 미테랑": {
+    "src": "assets/person-025.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Fran%C3%A7ois_Mitterrand_in_1983_(cropped).jpg",
+    "credit": "Comet Photo AG (Zürich)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "President_François_Mitterrand_in_1983_(cropped).jpg",
+    "resized": true
+  },
+  "오토 폰 비스마르크": {
+    "src": "assets/person-026.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_(cropped).jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Otto_von_Bismarck_1885_(cropped).jpg",
+    "resized": true
+  },
+  "샤를 드골": {
+    "src": "assets/person-027.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(cropped)_(c)(2).jpg",
+    "credit": "Office of War Information, Overseas Picture Division. [1] The image prefix (LC-USW3) at the Library of Congress image page matches that of pictures from the OWI collection (see prefix list here .",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "De_Gaulle-OWI_(cropped)_(c)(2).jpg",
+    "resized": true
+  },
+  "박정희": {
+    "src": "assets/person-028.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait.jpg",
+    "credit": "Korea.net / Korean Culture and Information Service (Photographer name)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Park_Chung_Hee_(박정희)_Presidential_Portrait.jpg",
+    "resized": true
+  },
+  "에드먼드 버크": {
+    "src": "assets/person-029.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Edmund_Burke,_1729_-_1797._Statesman,_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland_(cropped).jpg",
+    "credit": "",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Sir_Joshua_Reynolds_-_Edmund_Burke,_1729_-_1797._Statesman,_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland_(cropped).jpg",
+    "resized": true
+  },
+  "러셀 커크": {
+    "src": "assets/person-031.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirk_1962.jpg",
+    "credit": "Unknown photographer Unknown photographer",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Kirk_1962.jpg",
+    "resized": true
+  },
+  "김성수": {
+    "src": "assets/person-032.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Inchon_Kim_Seongsu.jpg",
+    "credit": "This file is in the public domain in the Republic of Korea (South Korea) because its term of copyright has expired there. ( details ) According to Articles 39 of the Copyright Act of South Korea , under the jurisdiction of the Government of the South Korea, all copyrighted works enter the public domain 70 years (30 years before July 1987, 50 years before July 2013) after the death of the creator (there being multiple creators, the creator who dies last). In other words, works of which authors died before 1 January 1963 are in the public domain in South Korea. However, according to Article 36(1) of the Copyright Act (No. 3916, 1 July 1987) , author's economic rights in a work which is first made public in more than 40 years and not exceeding 50 years after his or her death, shall continue to subsist for a period of 10 years after it is made public. (This is only applicable from July 1987 to June 2013.) There are exceptional cases. According to Articles 49 of the Copyright Act, author's economic rights are to belong to the state according to provisions of the Civil Law and other laws upon the death of a copyright owner without heir. Note : Use {{PD-South Korea-photo-1977}} for photos published before 1 January 1977, use {{PD-South Korea-anon}} for anonymous and pseudonymous works, use {{PD-South Korea-organization}} for works made for hire or cinematographic works.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Inchon_Kim_Seongsu.jpg",
+    "resized": true
+  },
+  "로널드 레이건": {
+    "src": "assets/person-035.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg",
+    "credit": "Michael Evans",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Official_Portrait_of_President_Reagan_1981.jpg",
+    "resized": true
+  },
+  "키스 조지프": {
+    "src": "assets/person-036.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sir_Keith_Joseph_visits_Llangefni_and_Caernarfon_(1469270)_Crop.jpg",
+    "credit": "Geoff Charles",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "Sir_Keith_Joseph_visits_Llangefni_and_Caernarfon_(1469270)_Crop.jpg",
+    "resized": true
+  },
+  "프리드리히 엥겔스": {
+    "src": "assets/person-038.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Engels.jpg",
+    "credit": "William Hall (1826-1898)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Engels.jpg",
+    "resized": true
+  },
+  "로버트 오언": {
+    "src": "assets/person-039.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Robert_Owen_by_William_Henry_Brooke.jpg",
+    "credit": "William Henry Brooke",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Robert_Owen_by_William_Henry_Brooke.jpg",
+    "resized": true
+  },
+  "에두아르트 베른슈타인": {
+    "src": "assets/person-040.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eduard_Bernstein_Portrait_(cropped).jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Eduard_Bernstein_Portrait_(cropped).jpg",
+    "resized": true
+  },
+  "올로프 팔메": {
+    "src": "assets/person-041.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Olof_Palme_1974_(cropped).jpg",
+    "credit": "Bert Verhoeff for Anefo",
+    "license": "CC BY-SA 3.0 nl",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+    "title": "Olof_Palme_1974_(cropped).jpg",
+    "resized": true
+  },
+  "빌리 브란트": {
+    "src": "assets/person-042.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F057884-0009,_Willy_Brandt.jpg",
+    "credit": "Bundesarchiv, B 145 Bild-F057884-0009 / Engelbert Reineke / CC-BY-SA 3.0",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "title": "Bundesarchiv_B_145_Bild-F057884-0009,_Willy_Brandt.jpg",
+    "resized": true
+  },
+  "조봉암": {
+    "src": "assets/person-043.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Cho_Bong-am.png",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Cho_Bong-am.png",
+    "resized": true
+  },
+  "앤서니 기든스": {
+    "src": "assets/person-046.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Anthony_Giddens_at_the_Progressive_Governance_Converence,_Budapest,_Hungary,_2004_October.jpg",
+    "credit": "Szusi",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Anthony_Giddens_at_the_Progressive_Governance_Converence,_Budapest,_Hungary,_2004_October.jpg",
+    "resized": true
+  },
+  "밀턴 프리드먼": {
+    "src": "assets/person-047.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Milton_Friedman_(4x5_cropped).jpg",
+    "credit": "Bachrach Studios",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Portrait_of_Milton_Friedman_(4x5_cropped).jpg",
+    "resized": true
+  },
+  "프리드리히 하이에크": {
+    "src": "assets/person-048.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg",
+    "credit": "The original uploader was DickClarkMises at English Wikipedia .",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Friedrich_Hayek_portrait.jpg",
+    "resized": true
+  },
+  "제임스 뷰캐넌": {
+    "src": "assets/person-049.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:James_Buchanan_by_Atlas_network.jpg",
+    "credit": "Atlas Network Official website",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "James_Buchanan_by_Atlas_network.jpg",
+    "resized": true
+  },
+  "프레데리크 바스티아": {
+    "src": "assets/person-051.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bastiat.jpg",
+    "credit": "Émile Desmaisons. Lithograph by Auguste-Hilaire Léveillé.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Bastiat.jpg",
+    "resized": true
+  },
+  "리처드 코브던": {
+    "src": "assets/person-052.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hon._Richard_Corden,_M.P_-_NARA_-_528678.jpg",
+    "credit": "Mathew Benjamin Brady",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Hon._Richard_Corden,_M.P_-_NARA_-_528678.jpg",
+    "resized": true
+  },
+  "장바티스트 세": {
+    "src": "assets/person-053.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Say.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Jean-Baptiste_Say.jpg",
+    "resized": true
+  },
+  "살바도르 아옌데": {
+    "src": "assets/person-054.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Salvador_Allende_Gossens-.jpg",
+    "credit": "Biblioteca del Congreso Nacional de Chile",
+    "license": "CC BY 3.0 cl",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/cl/deed.en",
+    "title": "Salvador_Allende_Gossens-.jpg",
+    "resized": true
+  },
+  "유진 데브스": {
+    "src": "assets/person-055.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eugene_V._Debs,_bw_photo_portrait,_1897.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Eugene_V._Debs,_bw_photo_portrait,_1897.jpg",
+    "resized": true
+  },
+  "클레멘트 애틀리": {
+    "src": "assets/person-056.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Person_attlee2.jpg",
+    "credit": "Presumably Yousuf Karsh",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Person_attlee2.jpg",
+    "resized": true
+  },
+  "조소앙": {
+    "src": "assets/person-057.png",
+    "page": "https://commons.wikimedia.org/wiki/File:South_Korean_Green_Progressivism_Flags_Symbol.png",
+    "credit": "Mao1111",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "title": "South_Korean_Green_Progressivism_Flags_Symbol.png",
+    "resized": true
+  },
+  "존 롤스": {
+    "src": "assets/person-058.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Rawls_(1971_photo_portrait).jpg",
+    "credit": "Published by the Belknap Press of Harvard University Press . Photograph taken by Alec Rawls, John's son. The portrait was uncredited on the original dust jacket, but Alec is identified as its photographer on the copyright page of the 1994 German-language first edition of the book John Rawls by Thomas Pogge .",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "John_Rawls_(1971_photo_portrait).jpg",
+    "resized": true
+  },
+  "토머스 힐 그린": {
+    "src": "assets/person-059.png",
+    "page": "https://commons.wikimedia.org/wiki/File:T.H._Green.png",
+    "credit": "Pessimistic Idealism",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "T.H._Green.png",
+    "resized": true
+  },
+  "존 스튜어트 밀": {
+    "src": "assets/person-063.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg",
+    "credit": "London Stereoscopic Company",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg",
+    "resized": true
+  },
+  "아이제이아 벌린": {
+    "src": "assets/person-064.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IsaiahBerlin1983.jpg",
+    "credit": "Rob C. Croes (ANEFO)",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "title": "IsaiahBerlin1983.jpg",
+    "resized": true
+  },
+  "벵자맹 콩스탕": {
+    "src": "assets/person-065.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Roche_-_Portrait_de_Benjamin_Constant_(1767-1830),_%C3%A9crivain_et_homme_politique_-_P1679_-_Mus%C3%A9e_Carnavalet_(cropped).jpg",
+    "credit": "Hercule de Roche",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "title": "Roche_-_Portrait_de_Benjamin_Constant_(1767-1830),_écrivain_et_homme_politique_-_P1679_-_Musée_Carnavalet_(cropped).jpg",
+    "resized": true
+  },
+  "장준하": {
+    "src": "assets/person-067.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%EC%9E%A5%EC%A4%80%ED%95%98.jpg",
+    "credit": "장준하 기념사업회",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "장준하.jpg",
+    "resized": true
+  },
+  "존 로크": {
+    "src": "assets/person-068.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg",
+    "credit": "Godfrey Kneller",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg",
+    "resized": true
+  },
+  "애덤 스미스": {
+    "src": "assets/person-069.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Adam_Smith_The_Muir_portrait.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Adam_Smith_The_Muir_portrait.jpg",
+    "resized": true
+  },
+  "알렉시 드 토크빌": {
+    "src": "assets/person-070.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Alexis_de_Tocqueville.jpg",
+    "credit": "Théodore Chassériau",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Portrait_of_Alexis_de_Tocqueville.jpg",
+    "resized": true
+  },
+  "루트비히 폰 미제스": {
+    "src": "assets/person-072.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ludwig_von_Mises_(3x4_cropped).jpg",
+    "credit": "Ludwig von Mises Institute",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Ludwig_von_Mises_(3x4_cropped).jpg",
+    "resized": true
+  },
+  "아인 랜드": {
+    "src": "assets/person-073.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ayn_Rand_(1943_Talbot_portrait).jpg",
+    "credit": "Photo portrait credited to \"Talbot\" (though not on original dust jacket). Published by the Bobbs-Merrill Company .",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Ayn_Rand_(1943_Talbot_portrait).jpg",
+    "resized": true
+  },
+  "허버트 스펜서": {
+    "src": "assets/person-074.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spencer1.jpg",
+    "credit": "scanned by contributor from original in his possession",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Spencer1.jpg",
+    "resized": true
+  },
+  "미하일 바쿠닌": {
+    "src": "assets/person-075.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mikhail_Bakunin_Nader_(3x4_cropped).jpg",
+    "credit": "Nadar",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Mikhail_Bakunin_Nader_(3x4_cropped).jpg",
+    "resized": true
+  },
+  "표트르 크로폿킨": {
+    "src": "assets/person-076.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Peter_Kropotkin_circa_1900.jpg",
+    "credit": "Nadar",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Peter_Kropotkin_circa_1900.jpg",
+    "resized": true
+  },
+  "엠마 골드만": {
+    "src": "assets/person-077.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Emma_Goldman_seated.jpg",
+    "credit": "Takuma Kajiwara",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Emma_Goldman_seated.jpg",
+    "resized": true
+  },
+  "신채호": {
+    "src": "assets/person-078.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%EB%8B%A8%EC%9E%AC%EC%8B%A0%EC%B1%84%ED%98%B8.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "단재신채호.jpg",
+    "resized": true
+  },
+  "유림": {
+    "src": "assets/person-079.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%EC%9C%A0%EB%A6%BC.JPG",
+    "credit": "1991년 4월12일자 한겨레",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "유림.JPG",
+    "resized": true
+  },
+  "헨리 데이비드 소로": {
+    "src": "assets/person-083.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored.jpg",
+    "credit": "Benjamin D. Maxham active 1848 - 1858",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored.jpg",
+    "resized": true
+  },
+  "마하트마 간디": {
+    "src": "assets/person-084.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+    "credit": "Elliott & Fry",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Mahatma-Gandhi,_studio,_1931.jpg",
+    "resized": true
+  },
+  "윌리엄 고드윈": {
+    "src": "assets/person-085.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:William_Godwin_by_Henry_William_Pickersgill.jpg",
+    "credit": "Henry William Pickersgill",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "William_Godwin_by_Henry_William_Pickersgill.jpg",
+    "resized": true
+  },
+  "함석헌": {
+    "src": "assets/person-086.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamseokheon_in_his_youth.jpg",
+    "credit": "http://ssialsori.net/",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "Hamseokheon_in_his_youth.jpg",
+    "resized": true
+  },
+  "로버트 노직": {
+    "src": "assets/person-087.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Robert_Nozick_1977_Libertarian_Review_cover_(4x5_cropped).jpg",
+    "credit": "Libertarian Review",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Robert_Nozick_1977_Libertarian_Review_cover_(4x5_cropped).jpg",
+    "resized": true
+  },
+  "론 폴": {
+    "src": "assets/person-088.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ron_Paul_2023_(3x4_cropped).jpg",
+    "credit": "Gage Skidmore from Surprise, AZ, United States of America",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "Ron_Paul_2023_(3x4_cropped).jpg",
+    "resized": true
+  },
+  "티보 마찬": {
+    "src": "assets/person-089.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:TiborMachan_Italy06.jpg",
+    "credit": "Relative of photo subject",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "title": "TiborMachan_Italy06.jpg",
+    "resized": true
+  },
+  "머리 로스바드": {
+    "src": "assets/person-090.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Murray_Rothbard_Portrait.jpg",
+    "credit": "Ludwig von Mises Institute",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Murray_Rothbard_Portrait.jpg",
+    "resized": true
+  },
+  "데이비드 프리드먼": {
+    "src": "assets/person-091.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:David_Friedman_2017_Young_Americans_for_Liberty_National_Convention_(4x5_cropped).jpg",
+    "credit": "Gage Skidmore from Peoria, AZ, United States of America",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "David_Friedman_2017_Young_Americans_for_Liberty_National_Convention_(4x5_cropped).jpg",
+    "resized": true
+  },
+  "한스헤르만 호페": {
+    "src": "assets/person-092.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hans-Hermann_Hoppe_2024_(cropped).jpg",
+    "credit": "Mises Institute",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "title": "Hans-Hermann_Hoppe_2024_(cropped).jpg",
+    "resized": true
+  }
+}
