@@ -40,7 +40,27 @@ def download(title,stem,width):
             return {'src':'assets/'+name,'page':info['descriptionurl'],'credit':credit,'license':license,'licenseUrl':val('LicenseUrl'),'title':title,'resized':u!=info.get('url')}
         except Exception: pass
     return None
+FALLBACK={
+ '마오쩌둥':['Mao Zedong portrait.jpg','Mao Zedong 1959.jpg','Mao Zedong in 1963.jpg'],
+ '김일성':['Kim Il-sung 1950.jpg','Kim Il Sung Portrait.png','Kim Il Sung 1946.jpg'],
+ '마이클 오크숏':['Michael Oakeshott.jpg'],
+ '송진우':['Song Jin-u.jpg','Song Jin-woo.jpg'],
+ '마거릿 대처':['Margaret Thatcher headshot.jpg','Margaret Thatcher Portrait 1984.jpg'],
+ '카를 마르크스':['Karl Marx 001.jpg','Karl Marx 1875.jpg'],
+ '토니 블레어':['Tony Blair 2010.jpg','Tony Blair 2007.jpg','Tony Blair (cropped).jpg'],
+ '빌 클린턴':['Bill Clinton.jpg','Bill Clinton Official Portrait.jpg'],
+ '이명박':['Lee Myung-bak presidential portrait.jpg','Lee Myung-bak 2008.jpg'],
+ '레너드 홉하우스':['Leonard Trelawny Hobhouse.jpg','L. T. Hobhouse.jpg'],
+ '김대중':['Kim Dae-jung 2002.jpg','Kim Dae-jung presidential portrait.jpg'],
+ '노무현':['Roh Moo-hyun presidential portrait.jpg','Roh Moo-hyun 2003.jpg'],
+ '김영삼':['Kim Young-sam 1996.jpg','Kim Young-sam presidential portrait.jpg'],
+}
 def portrait(n,p,i):
+    for title in FALLBACK.get(n,[]):
+        try:
+            result=download(title,f"person-{i:03}",320)
+            if result:return result
+        except Exception:pass
     titles=[('ko.wikipedia.org',KO.get(n,n)),('en.wikipedia.org',p['en'])] if re.search(r'^(김|이|박|전|노|조|송|장|민|신|유|함)',n) and not n.startswith(('이오','이마','장바','장 보','조제')) else [('en.wikipedia.org',p['en']),('ko.wikipedia.org',KO.get(n,n))]
     for host,title in titles:
         try:
@@ -52,15 +72,17 @@ def portrait(n,p,i):
     return None
 def save(name,data):
     (OUT/name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-portraits={}
+portraits=json.loads((OUT/'portraits.json').read_text(encoding='utf-8')) if (OUT/'portraits.json').exists() else {}
 for i,(n,p) in enumerate(DATA['people'].items(),1):
+    if n in portraits and (ROOT/portraits[n]['src']).exists():continue
     r=portrait(n,p,i)
     if r:portraits[n]=r
     print(n,'OK' if r else 'NO LICENSED FILE',flush=True)
     time.sleep(.3)
 save('portraits.json',portraits)
-photos={}
+photos=json.loads((OUT/'question-photos.json').read_text(encoding='utf-8')) if (OUT/'question-photos.json').exists() else {}
 for key,title in [('14-0','Yakov Guminer - Arithmetic of a counter-plan poster (1931).jpg'),('14-1','Bundesarchiv Bild 183-R85625, Sowjetunion, Hüttenkombinat in Magnitogorsk.jpg'),('38-0','Demonstration of facial recognition software.jpg')]:
+    if key in photos and (ROOT/photos[key]['src']).exists():continue
     try:
         r=download(title,'question-'+key,640)
         if r:photos[key]=r
