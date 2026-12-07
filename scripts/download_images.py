@@ -24,7 +24,7 @@ def download(title,stem,width):
     info=p.get('imageinfo',[{}])[0]; m=info.get('extmetadata',{})
     val=lambda k:clean(m.get(k,{}).get('value',''))
     license=val('LicenseShortName')
-    if not re.search(r'public domain|cc0|cc.by|pdm',license,re.I) or re.search(r'\b(?:NC|ND)\b',license,re.I) or val('Restrictions'):
+    if not re.search(r'public domain|cc0|cc.by|pdm|no known copyright restrictions|kogl type 1|korea open government license type 1',license,re.I) or re.search(r'\b(?:NC|ND)\b',license,re.I) or val('Restrictions'):
         return None
     credit=val('Attribution') or val('Artist') or val('Credit')
     if re.search(r'cc.by',license,re.I) and (not credit or not val('LicenseUrl')): return None
@@ -55,6 +55,19 @@ FALLBACK={
  '노무현':['Roh Moo-hyun presidential portrait.jpg','Roh Moo-hyun 2003.jpg'],
  '김영삼':['Kim Young-sam 1996.jpg','Kim Young-sam presidential portrait.jpg'],
 }
+FALLBACK.update({
+ '마오쩌둥':['Mao Zedong (1937).jpg','Mao Zedong (1936).jpg','Mao Zedong (1940).jpg'],
+ '김일성':['Kim Il-sung 1946.JPG'],
+ '마이클 오크숏':['Professor Michael Oakeshott, 1964.jpg','Michael Oakeshott.jpg'],
+ '송진우':['1935 Chairman of Dong-Ahilbo Song Jin-woo.jpg'],
+ '카를 마르크스':['Karl Marx.png','Karl Marx.jpg','Karl Marx 001 (cropped).jpg'],
+ '빌 클린턴':['President Bill Clinton.jpg','Bill Clinton official.jpg','44 Bill Clinton 3x4.jpg'],
+ '이명박':['Lee Myung-bak presidential portrait (cropped).jpg','Lee Myung-bak presidential portrait.jpg','Lee Myung-bak.png'],
+ '레너드 홉하우스':['Leonard Trelawny Hobhouse, c1910.jpg','Hobhouse.jpg'],
+ '김대중':['Kim Dae-jung presidential portrait (cropped).jpg','Kim Dae-jung presidential portrait.jpg','Bill Clinton Kim Dae-Jung (cropped headshot).jpg'],
+ '노무현':['Roh Moo-hyun presidential portrait (cropped).jpg','Roh Moo-hyun presidential portrait.jpg'],
+ '김영삼':['Kim Young-sam.png','Kim Young-sam 1975.jpg','Kim Young-sam presidential portrait.jpg'],
+})
 def portrait(n,p,i):
     for title in FALLBACK.get(n,[]):
         try:
