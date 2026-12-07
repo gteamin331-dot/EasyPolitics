@@ -673,5 +673,23 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "title": "Hans-Hermann_Hoppe_2024_(cropped).jpg",
     "resized": true
+  },
+  "마거릿 대처": {
+    "src": "assets/person-034.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Margaret_Thatcher_headshot.jpg",
+    "credit": "White House Photographic Office",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Margaret Thatcher headshot.jpg",
+    "resized": true
+  },
+  "토니 블레어": {
+    "src": "assets/person-044.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tony_Blair_2010.jpg",
+    "credit": "Andrew Rusk from Toronto, Canada",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "title": "Tony Blair 2010.jpg",
+    "resized": true
   }
 }
