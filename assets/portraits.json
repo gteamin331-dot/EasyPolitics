@@ -691,5 +691,95 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "title": "Tony Blair 2010.jpg",
     "resized": true
+  },
+  "마오쩌둥": {
+    "src": "assets/person-002.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_(1937).jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Mao Zedong (1937).jpg",
+    "resized": true
+  },
+  "김일성": {
+    "src": "assets/person-004.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kim_Il-sung_1946.JPG",
+    "credit": "Korean People Journal",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Kim Il-sung 1946.JPG",
+    "resized": true
+  },
+  "송진우": {
+    "src": "assets/person-033.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1935_Chairman_of_Dong-Ahilbo_Song_Jin-woo.jpg",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "1935 Chairman of Dong-Ahilbo Song Jin-woo.jpg",
+    "resized": true
+  },
+  "카를 마르크스": {
+    "src": "assets/person-037.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Karl_Marx.png",
+    "credit": "John Jabez Edwin Mayall",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Karl Marx.png",
+    "resized": true
+  },
+  "빌 클린턴": {
+    "src": "assets/person-045.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Bill_Clinton.jpg",
+    "credit": "U.S. Government",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "President Bill Clinton.jpg",
+    "resized": true
+  },
+  "이명박": {
+    "src": "assets/person-050.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lee_Myung-bak_presidential_portrait_(cropped).jpg",
+    "credit": "대한민국 국가기록원",
+    "license": "KOGL Type 1",
+    "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do",
+    "title": "Lee Myung-bak presidential portrait (cropped).jpg",
+    "resized": true
+  },
+  "레너드 홉하우스": {
+    "src": "assets/person-060.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hobhouse.jpg",
+    "credit": "User Paul venter on en.wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Hobhouse.jpg",
+    "resized": true
+  },
+  "김대중": {
+    "src": "assets/person-061.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kim_Dae-jung_presidential_portrait_(cropped).jpg",
+    "credit": "대한민국 국가기록원",
+    "license": "KOGL Type 1",
+    "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do",
+    "title": "Kim Dae-jung presidential portrait (cropped).jpg",
+    "resized": true
+  },
+  "노무현": {
+    "src": "assets/person-062.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Roh_Moo-hyun_presidential_portrait_(cropped).jpg",
+    "credit": "대한민국 국가기록원",
+    "license": "KOGL Type 1",
+    "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do",
+    "title": "Roh Moo-hyun presidential portrait (cropped).jpg",
+    "resized": true
+  },
+  "김영삼": {
+    "src": "assets/person-066.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Kim_Young-sam.png",
+    "credit": "DoD",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "title": "Kim Young-sam.png",
+    "resized": true
   }
 }
