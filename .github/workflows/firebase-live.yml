@@ -30,3 +30,16 @@ jobs:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_EASYPOLITICS }}
           projectId: easypolitics
           channelId: live
+      - name: Verify deployed page
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3 4 5 6; do
+            if curl -fsSL --max-time 15 -D /tmp/easy-headers "https://easypolitics.web.app/?build=${GITHUB_SHA}-${attempt}" -o /tmp/easy-live.html && cmp -s /tmp/easy-live.html hosting-dist/index.html && grep -qi '^cache-control:.*no-store' /tmp/easy-headers && ! grep -Eq 'aidDiagram|visualData|계엄과 국회의 해제 요구' /tmp/easy-live.html; then
+              echo "Verified deployed HTML, cache policy, and absence of diagrams."
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Live HTML or cache policy did not match expected deployment."
+          exit 1
